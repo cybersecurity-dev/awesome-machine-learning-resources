@@ -62,11 +62,70 @@ flowchart LR
 - [Contributing](#contributing)
 - [Contributors](#contributors)
 
+> Supervised Learning
+```mermaid
+flowchart LR
+    A["Labeled Dataset<br/>(X, Y)"]
+    --> B["Model Training"]
+
+    B --> C["Trained Model"]
+
+    D["New Input X"]
+    --> C
+
+    C --> E{"Prediction Type"}
+
+    E --> F["Classification<br/>Discrete Label"]
+    E --> G["Regression<br/>Continuous Value"]
+
+    F --> H["Benign / Malware"]
+    G --> I["Predicted Traffic Volume"]
+
+    style A fill:#1565C0,color:#fff
+    style B fill:#00897B,color:#fff
+    style C fill:#6A1B9A,color:#fff
+    style E fill:#FFF3E0,color:#111
+```
 ### Books
 * [AI Engineering: Building Applications with Foundation Models](https://www.amazon.com/AI-Engineering-Building-Applications-Foundation/dp/B0DWHRL19D)
 * [Machine Learning with PyTorch and Scikit-Learn: Develop machine learning and deep learning models with Python](https://www.amazon.com/Machine-Learning-PyTorch-Scikit-Learn-learning/dp/1801819319)
 * [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems](https://www.amazon.com/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1098125975)
 * [Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications](https://www.amazon.com/Designing-Machine-Learning-Systems-Production-Ready/dp/1098107969)
+
+> Unsupervised Learning
+```mermaid
+flowchart TD
+    A["Unlabeled Dataset"]
+    --> B{"Learning Objective"}
+
+    B --> C["Clustering"]
+    B --> D["Dimensionality Reduction"]
+    B --> E["Association Mining"]
+    B --> F["Anomaly Detection"]
+
+    C --> C1["K-Means"]
+    C --> C2["DBSCAN"]
+    C --> C3["HDBSCAN"]
+
+    D --> D1["PCA"]
+    D --> D2["UMAP"]
+    D --> D3["Autoencoder"]
+
+    E --> E1["Apriori"]
+    E --> E2["FP-Growth"]
+
+    F --> F1["Isolation Forest"]
+    F --> F2["Local Outlier Factor"]
+
+    classDef main fill:#263238,color:#fff
+    classDef category fill:#00897B,color:#fff
+    classDef method fill:#E0F2F1,color:#111
+
+    class A main
+    class B category
+    class C,D,E,F category
+    class C1,C2,C3,D1,D2,D3,E1,E2,F1,F2 method
+```
 
 ### Courses
 * [Introduction to Machine Learning by `Google`](https://developers.google.com/machine-learning/intro-to-ml) - Introduction to Machine Learning. This course introduces machine learning (ML) concepts. This course does not cover how to implement ML or work with data.
@@ -79,6 +138,8 @@ flowchart LR
 - [Introduction to Machine Learning by MIT OpenCourseWare](https://youtu.be/h0e2HAPTGF4?si=A2_rYyQqxRi5te_v)
 
 ### Blogs
+
+
 
 ##
 
