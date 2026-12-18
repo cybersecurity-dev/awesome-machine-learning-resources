@@ -1,5 +1,43 @@
 <div align="center">
 
+```mermaid
+flowchart LR
+    ML["Machine Learning"]
+
+    ML --> SL["Supervised Learning"]
+    ML --> UL["Unsupervised Learning"]
+    ML --> SSL["Semi-Supervised Learning"]
+    ML --> SELF["Self-Supervised Learning"]
+    ML --> RL["Reinforcement Learning"]
+
+    SL --> SL1["Classification"]
+    SL --> SL2["Regression"]
+
+    UL --> UL1["Clustering"]
+    UL --> UL2["Dimensionality Reduction"]
+    UL --> UL3["Association Mining"]
+
+    SSL --> SSL1["Label Propagation"]
+    SSL --> SSL2["Pseudo-Labeling"]
+    SSL --> SSL3["Consistency Regularization"]
+
+    SELF --> SELF1["Contrastive Learning"]
+    SELF --> SELF2["Masked Prediction"]
+    SELF --> SELF3["Predictive Pretraining"]
+
+    RL --> RL1["Value-Based Methods"]
+    RL --> RL2["Policy-Based Methods"]
+    RL --> RL3["Actor-Critic Methods"]
+
+    classDef root fill:#263238,color:#fff,stroke:#111,stroke-width:2px
+    classDef paradigm fill:#1565C0,color:#fff
+    classDef task fill:#E3F2FD,color:#111,stroke:#1565C0
+
+    class ML root
+    class SL,UL,SSL,SELF,RL paradigm
+    class SL1,SL2,UL1,UL2,UL3,SSL1,SSL2,SSL3,SELF1,SELF2,SELF3,RL1,RL2,RL3 task
+```
+
 # **`Awesome`** Machine Learning Resources
 </div>
 
