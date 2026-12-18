@@ -134,8 +134,52 @@ flowchart TD
 * [Machine Learning Glossary: ML Fundamentals by `Google`](https://developers.google.com/machine-learning/glossary/fundamentals)
 * [Text Classification by `Google`](https://developers.google.com/machine-learning/guides/text-classification)
 
+> Semi-Supervised Learning
+```mermaid
+flowchart LR
+    A["Small Labeled Dataset"]
+    --> C["Semi-Supervised Training"]
+
+    B["Large Unlabeled Dataset"]
+    --> C
+
+    C --> D["Learned Model"]
+
+    D --> E["Classification / Prediction"]
+
+    style A fill:#1565C0,color:#fff
+    style B fill:#EF6C00,color:#fff
+    style C fill:#00897B,color:#fff
+    style D fill:#6A1B9A,color:#fff
+```
+
 ### Videos
 - [Introduction to Machine Learning by MIT OpenCourseWare](https://youtu.be/h0e2HAPTGF4?si=A2_rYyQqxRi5te_v)
+
+
+> Self-Supervised Learning
+```mermaid
+flowchart LR
+    A["Unlabeled Data"]
+    --> B["Pretext Task"]
+
+    B --> C["Self-Supervised Training"]
+
+    C --> D["Pretrained Encoder"]
+
+    D --> E["Learned Representations"]
+
+    E --> F["Downstream Task"]
+
+    F --> G["Classification"]
+    F --> H["Clustering"]
+    F --> I["Anomaly Detection"]
+
+    style A fill:#455A64,color:#fff
+    style B fill:#1565C0,color:#fff
+    style C fill:#00897B,color:#fff
+    style D fill:#6A1B9A,color:#fff
+```
 
 ### Blogs
 
